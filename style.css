@@ -1,0 +1,56 @@
+#h{
+    cursor: pointer;
+    border-radius: 5px;
+    border:3px blue;
+    height: 25px;
+    width: 100px;
+}
+#h:hover{
+    color: white;
+    background-color: blue;
+}
+#x{
+    cursor: pointer;
+    border-radius: 5px;
+    border:3px blue;
+    height: 25px;
+    width: 100px;
+}
+#x:hover{
+    color:white;
+    background-color: blue;
+}
+input{
+    border-radius: 6px;
+}
+#d{
+    cursor: pointer;
+}
+#d:hover{
+    color:white;
+    background-color: blue;
+}
+.t{
+    cursor: pointer;
+    border-radius: 50%;
+    text-align: center;
+    height: 50px;
+    width: 50px;
+    background-color: #0587f2;
+    border: 3px #0587f2;
+    color: white;
+    position: fixed;
+    bottom:10px;
+    right: 20px;
+}
+.t:hover{
+    color:white;
+    background-color: blue;
+}
+.m{
+    padding: 10px;
+    margin: 10px white;
+    border: 100px white;
+    position: relative;
+    top: 20px;
+}
